@@ -1,0 +1,19 @@
+<map id="ContentArea" name="ContentArea">
+<area shape="rect" id="Node000001" title=" " alt="" coords="412,539,551,672"/>
+<area shape="rect" id="Node000004" href="$class_connect.html" title=" " alt="" coords="5,741,144,832"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="396,629,282,667,218,692,157,722,126,744,123,739,155,718,216,688,280,662,400,626"/>
+<area shape="rect" id="Node000005" href="$class_goals.html" title=" " alt="" coords="168,720,307,853"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="402,661,320,722,308,731,306,727,317,718,397,663"/>
+<area shape="rect" id="Node000006" href="$class_installation.html" title=" " alt="" coords="331,741,470,832"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="448,684,422,744,418,740,443,687"/>
+<area shape="rect" id="Node000007" href="$class_menu.html" title=" " alt="" coords="493,720,632,853"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="519,683,536,721,531,719,516,688"/>
+<area shape="rect" id="Node000008" href="$class_settings.html" title=" " alt="" coords="656,741,795,832"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="564,659,646,718,675,742,669,741,643,722,563,665"/>
+<area shape="rect" id="Node000009" href="$class_tracking.html" title=" " alt="" coords="819,720,958,853"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="565,625,683,662,747,688,808,718,821,728,816,727,806,722,745,692,681,667,565,630"/>
+<area shape="rect" id="Node000002" href="$class_i_menu_stack.html" title=" " alt="" coords="409,123,554,491"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="483,503,484,540,479,538,480,508"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="451,5,512,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="482,87,484,124,479,122,481,92"/>
+</map>

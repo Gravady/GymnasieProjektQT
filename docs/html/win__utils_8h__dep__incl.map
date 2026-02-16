@@ -1,0 +1,39 @@
+<map id="include/windows/win_utils.h" name="include/windows/win_utils.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="734,5,876,48"/>
+<area shape="rect" id="Node000002" href="$cifile_8h.html" title=" " alt="" coords="610,96,741,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="765,56,707,98,705,93,760,58"/>
+<area shape="rect" id="Node000007" href="$sound_8cpp.html" title=" " alt="" coords="1132,285,1278,312"/>
+<area shape="poly" id="edge21_Node000001_Node000007" title=" " alt="" coords="837,57,881,97,931,137,999,182,1069,224,1182,285,1177,284,1067,228,996,187,927,141,877,101,836,62"/>
+<area shape="rect" id="Node000012" href="$debug_8h.html" title=" " alt="" coords="5,285,173,312"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="717,53,531,111,421,148,313,189,199,242,113,287,110,283,197,237,311,184,419,143,530,106,722,50"/>
+<area shape="rect" id="Node000016" href="$decode_8cpp.html" title=" " alt="" coords="940,104,1094,131"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="869,52,989,103,984,104,868,57"/>
+<area shape="rect" id="Node000003" href="$cijson_8h.html" title=" " alt="" coords="734,187,865,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="717,145,773,186,768,186,716,150"/>
+<area shape="rect" id="Node000010" href="$citext_8h.html" title=" " alt="" coords="513,187,644,229"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="644,148,603,188,600,184,639,151"/>
+<area shape="rect" id="Node000015" href="$cifile_8cpp.html" title=" " alt="" coords="324,195,488,221"/>
+<area shape="poly" id="edge18_Node000002_Node000015" title=" " alt="" coords="596,145,446,197,444,192,601,143"/>
+<area shape="rect" id="Node000004" href="$window__elements_8h.html" title=" " alt="" coords="582,277,713,320"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="753,237,684,279,682,274,748,238"/>
+<area shape="rect" id="Node000006" href="$window__elements_8cpp.html" title=" " alt="" coords="676,368,870,395"/>
+<area shape="poly" id="edge9_Node000003_Node000006" title=" " alt="" coords="846,237,864,255,877,276,883,299,877,321,864,338,849,351,814,370,812,365,846,347,860,334,872,319,878,299,872,278,859,259,844,242"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="880,226,884,227,1120,275,1155,285,1150,285,1119,280,883,232,880,231"/>
+<area shape="rect" id="Node000008" href="$cijson_8cpp.html" title=" " alt="" coords="937,285,1108,312"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="866,233,993,285,988,285,866,238"/>
+<area shape="rect" id="Node000009" href="$popup_8cpp.html" title=" " alt="" coords="738,285,862,312"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="801,243,802,287,798,283,798,247"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title=" " alt="" coords="244,368,318,395"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="570,321,319,375,318,370,565,320"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="693,326,756,368,751,367,692,331"/>
+<area shape="poly" id="edge11_Node000010_Node000004" title=" " alt="" coords="605,239,634,278,629,276,603,244"/>
+<area shape="rect" id="Node000011" href="$startup_8h.html" title=" " alt="" coords="197,285,365,312"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="495,234,324,287,323,282,500,232"/>
+<area shape="poly" id="edge14_Node000010_Node000012" title=" " alt="" coords="495,231,410,248,340,257,185,280,148,287,146,282,185,275,340,252,409,243,500,229"/>
+<area shape="rect" id="Node000014" href="$citext_8cpp.html" title=" " alt="" coords="388,285,558,312"/>
+<area shape="poly" id="edge17_Node000010_Node000014" title=" " alt="" coords="545,238,489,287,487,283,540,241"/>
+<area shape="poly" id="edge13_Node000011_Node000005" title=" " alt="" coords="283,326,283,369,279,366,279,330"/>
+<area shape="poly" id="edge15_Node000012_Node000005" title=" " alt="" coords="134,316,253,366,249,369,132,321"/>
+<area shape="rect" id="Node000013" href="$debug_8cpp.html" title=" " alt="" coords="10,368,168,395"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="91,326,92,369,86,367,87,329"/>
+</map>

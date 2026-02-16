@@ -1,0 +1,7 @@
+<map id="YesOrNo" name="YesOrNo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,240,90,309"/>
+<area shape="rect" id="Node000002" href="$class_i_popup.html" title=" " alt="" coords="11,123,84,192"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="49,205,50,241,45,240,47,210"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="19,5,77,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="48,87,50,123,45,123,47,92"/>
+</map>

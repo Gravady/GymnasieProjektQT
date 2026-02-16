@@ -1,0 +1,18 @@
+<map id="CalendarEntryPopup::onRemoveEntry" name="CalendarEntryPopup::onRemoveEntry">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,52,147,95"/>
+<area shape="rect" id="Node000002" href="$class_c_i_j_s_o_n.html#a5789b8db4dd6a2b7e1362d341a6d6526" title=" " alt="" coords="397,5,595,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,49,194,37,290,25,384,20,379,22,290,30,195,43,147,54"/>
+<area shape="rect" id="Node000004" href="$class_calendar_entry_popup.html#ad89f768e6d749fc53f0d1e18a8eaa651" title=" " alt="" coords="201,52,342,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,71,188,72,183,74,148,76"/>
+<area shape="rect" id="Node000006" href="$class_c_i_j_s_o_n.html#a593c07d404d3ddb4f91b79e505752c59" title=" " alt="" coords="195,119,349,145"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="147,92,213,113,208,115,147,97"/>
+<area shape="rect" id="Node000003" href="$class_c_i_f_i_l_e.html#ae3a0e3e8e6667dae3f2e4ed23950ba7f" title=" " alt="" coords="643,5,853,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="596,16,630,18,625,19,596,21"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="342,54,426,35,421,37,343,59"/>
+<area shape="rect" id="Node000005" href="$class_c_i_j_s_o_n.html#acfea43b4a584efb6129ff94c49224e8d" title=" " alt="" coords="404,60,589,87"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="342,71,391,73,385,74,343,76"/>
+<area shape="rect" id="Node000007" href="$class_c_i_j_s_o_n.html#a70b75ed3b756b4c5f345adef0cf2361a" title=" " alt="" coords="432,115,560,141"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="349,128,420,129,414,130,350,133"/>
+<area shape="rect" id="Node000008" href="$class_c_i_j_s_o_n.html#a1c0bcf6365cd6cb5dff34ea10ab87703" title=" " alt="" coords="432,165,560,192"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="339,143,419,162,414,162,339,149"/>
+</map>

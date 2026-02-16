@@ -1,0 +1,17 @@
+<map id="XAudioHandler::loadWav" name="XAudioHandler::loadWav">
+<area shape="rect" id="Node000001" title=" " alt="" coords="700,81,867,108"/>
+<area shape="rect" id="Node000002" href="$class_x_audio_handler.html#aba0aa8583b1118df38270eb9d3a3dcff" title=" " alt="" coords="475,81,652,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="682,95,653,97,652,92,688,94"/>
+<area shape="rect" id="Node000003" href="$popup_8cpp.html#ab0fde003476411238c9bf38ffb2daf58" title=" " alt="" coords="271,56,388,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="457,84,389,78,389,73,463,83"/>
+<area shape="rect" id="Node000006" href="$class_menu_stack.html#a841313c1088f431fafb01f3e77289980" title=" " alt="" coords="233,107,427,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="457,106,428,112,427,107,463,106"/>
+<area shape="rect" id="Node000004" href="$class_info_dialog.html#a3192dfb6e684ac4f39a27e4f13353f55" title=" " alt="" coords="21,5,169,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="254,55,160,35,160,30,258,52"/>
+<area shape="rect" id="Node000005" href="$class_yes_or_no.html#a8025570cef185e583fa4c400364b6e82" title=" " alt="" coords="27,56,163,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="253,71,163,72,163,67,258,68"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="70,107,120,133"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="215,122,120,123,120,117,219,118"/>
+<area shape="rect" id="Node000008" href="$class_menu_stack.html#afbf8cb4cfcf0a90d4a3d589831998169" title=" " alt="" coords="5,157,185,184"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="252,137,161,159,160,154,247,138"/>
+</map>

@@ -1,0 +1,4 @@
+C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/CMakeFiles/GymansieProjket.dir
+C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-build/CMakeFiles/ALL_BUILD.dir

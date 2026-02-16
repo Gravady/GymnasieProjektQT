@@ -1,0 +1,16 @@
+<map id="WidgetItemMemory" name="WidgetItemMemory">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,659,181,963"/>
+<area shape="rect" id="Node000002" href="$class_i_menu_stack.html" title=" " alt="" coords="178,1077,318,1403"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="24,965,24,1009,27,1031,34,1052,60,1094,92,1131,129,1163,167,1192,162,1193,126,1168,89,1135,55,1097,30,1054,22,1032,18,1009,24,960"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,1077,177,1054,152,981,153,975,183,1052,191,1078"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="281,776,343,845"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="312,857,308,950,296,1054,291,1079,287,1077,291,1053,303,950,310,862"/>
+<area shape="rect" id="Node000004" href="$class_main_window.html" title=" " alt="" coords="366,616,580,1005"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="373,1003,328,1094,323,1091,370,1007"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="296,240,392,309"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="355,321,407,543,425,616,419,616,401,545,354,327"/>
+<area shape="rect" id="Node000006" href="$class_window_work_flow.html" title=" " alt="" coords="416,240,531,309"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="474,306,476,600,471,599,472,311"/>
+<area shape="rect" id="Node000007" href="$class_s_c_r_e_e_n.html" title=" " alt="" coords="555,5,704,544"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="562,541,549,593,547,601,542,599,544,591,560,546"/>
+</map>

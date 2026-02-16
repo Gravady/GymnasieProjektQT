@@ -1,0 +1,7 @@
+<map id="playNotifySound" name="playNotifySound">
+<area shape="rect" id="Node000001" title=" " alt="" coords="201,31,318,57"/>
+<area shape="rect" id="Node000002" href="$class_info_dialog.html#a3192dfb6e684ac4f39a27e4f13353f55" title=" " alt="" coords="5,5,153,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,34,153,32,153,26,188,33"/>
+<area shape="rect" id="Node000003" href="$class_yes_or_no.html#a8025570cef185e583fa4c400364b6e82" title=" " alt="" coords="11,56,147,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,55,147,62,147,57,188,54"/>
+</map>

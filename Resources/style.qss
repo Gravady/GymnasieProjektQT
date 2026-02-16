@@ -1,0 +1,441 @@
+QMainWindow {
+    background-color: #f5f6f7;
+}
+
+QDialog {
+    background-color: #f5f6f7;
+}
+
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QWidget#side_menu {
+    background-color: #a8d1f1;
+    border: none;
+    min-width: 200px;
+}
+
+#side_menu QLabel {
+    color: #ffffff;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 20px;
+    margin: 2px 10px;
+    background-color: transparent;
+    border: none;
+}
+
+    #side_menu QLabel:hover {
+        background-color: #8dbad9;
+        border-radius: 0px;
+    }
+
+QLabel#side_menu_logo_image:hover {
+    background-color: transparent;
+}
+
+QLabel#side_menu_label_exit:hover {
+    background-color: #922b21;
+    border-radius: 0px;
+}
+
+QLabel#menu_welcome_label {
+    color: #000000;
+    font-size: 42px;
+    font-weight: 800;
+    padding: 20px 0px;
+    margin: 10px 0px;
+    background-color: transparent;
+    qproperty-alignment: 'AlignHCenter | AlignVCenter';
+}
+
+QFrame#goal_container_box,
+QFrame#progress_container_box {
+    background-color: #ffffff;
+    border: 2px solid #a8d1f1;
+    border-radius: 0px;
+    margin: 10px 20px;
+    padding: 10px;
+}
+
+QLabel#todays_goals_title,
+QLabel#weekly_progress_title {
+    font-weight: 800;
+    font-size: 18px;
+    color: #ffffff;
+    background-color: #a8d1f1;
+    border: none;
+    padding: 15px;
+    margin: 0px;
+}
+
+QLabel#goal_entry_label {
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+}
+
+    QLabel#goal_entry_label[alternate="true"] {
+        background-color: #e8f4fc;
+        color: #000000;
+    }
+
+    QLabel#goal_entry_label[alternate="false"] {
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+QLabel#goals_empty_label {
+    background-color: #ffffff;
+    color: #e74c3c;
+    padding: 20px;
+    font-style: italic;
+}
+
+QLabel#weekly_progress_label {
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+}
+
+    QLabel#weekly_progress_label[alternate="true"] {
+        background-color: #e8f4fc;
+        color: #000000;
+    }
+
+    QLabel#weekly_progress_label[alternate="false"] {
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+    QLabel#weekly_progress_label[status="future"] {
+        color: #bdc3c7;
+    }
+
+    QLabel#weekly_progress_label[status="nodata"] {
+        color: #95a5a6;
+        font-style: italic;
+    }
+
+    QLabel#weekly_progress_label[status="complete"] {
+        color: #27ae60;
+        font-weight: bold;
+    }
+
+    QLabel#weekly_progress_label[status="uncomplete"] {
+        color: #e74c3c;
+        font-weight: bold;
+    }
+
+QProgressBar#loading_progress_bar {
+    border-radius: 0px;
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    min-height: 50px;
+}
+
+    QProgressBar#loading_progress_bar[hasData="false"] {
+        border: 2px solid #a8d1f1;
+        color: #a8d1f1;
+    }
+
+        QProgressBar#loading_progress_bar[hasData="false"]::chunk {
+            background-color: #e8f4fc;
+        }
+
+    QProgressBar#loading_progress_bar[hasData="true"] {
+        border: 2px solid #a8d1f1;
+    }
+
+        QProgressBar#loading_progress_bar[hasData="true"]::chunk {
+            background-color: #a8d1f1;
+        }
+
+QFrame#pie_chart_container {
+    background-color: transparent;
+}
+
+QCalendarWidget QWidget {
+    background-color: #ffffff;
+    alternate-background-color: #f9f9f9;
+}
+
+    QCalendarWidget QWidget#qt_calendar_navigationbar {
+        background-color: #a8d1f1;
+        min-height: 60px;
+    }
+
+QCalendarWidget QToolButton {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    background-color: transparent;
+    border: none;
+    border-radius: 0px;
+    padding: 5px 10px;
+    margin: 0px;
+}
+
+    QCalendarWidget QToolButton:hover {
+        background-color: #8dbad9;
+    }
+
+QCalendarWidget QSpinBox {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    background-color: transparent;
+    selection-background-color: #8dbad9;
+    selection-color: white;
+    border: none;
+}
+
+    QCalendarWidget QSpinBox::up-button,
+    QCalendarWidget QSpinBox::down-button {
+        width: 0px;
+    }
+
+QToolButton#qt_calendar_prevmonth,
+QToolButton#qt_calendar_nextmonth {
+    border: none;
+    background-color: transparent;
+    width: 60px;
+    height: 60px;
+    qproperty-iconSize: 32px 32px;
+}
+
+    QToolButton#qt_calendar_prevmonth:hover,
+    QToolButton#qt_calendar_nextmonth:hover {
+        background-color: #8dbad9;
+        border: none;
+    }
+
+    QToolButton#qt_calendar_prevmonth:pressed,
+    QToolButton#qt_calendar_nextmonth:pressed {
+        background-color: #6a9cc2;
+    }
+
+QCalendarWidget QAbstractItemView {
+    font-size: 18px;
+    selection-background-color: #a8d1f1;
+    selection-color: white;
+    outline: 0;
+    color: #333333;
+    selection-border-radius: 0px;
+}
+
+QCalendarWidget QTableHeaderView::section {
+    background-color: white;
+    color: #a8d1f1;
+    padding: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-bottom: 2px solid #a8d1f1;
+}
+
+QLabel#calendar_range_label {
+    color: #7f8c8d;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+QFrame#settingBox {
+    background-color: #a8d1f1;
+    border-radius: 0px;
+}
+
+QLabel#settingLabel {
+    color: #ffffff;
+    font-size: 10pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: transparent;
+}
+
+QComboBox#settingCombo {
+    background-color: #ffffff;
+    border: 1px solid #a8d1f1;
+    border-radius: 0px;
+    padding: 8px;
+    color: #333333;
+    font-size: 11pt;
+    font-weight: bold;
+    qproperty-alignment: 'AlignCenter';
+}
+
+    QComboBox#settingCombo:hover {
+        background-color: #e8f4fc;
+        border: 1px solid #8dbad9;
+    }
+
+    QComboBox#settingCombo::drop-down {
+        width: 0px;
+        border: none;
+    }
+
+    QComboBox#settingCombo::down-arrow {
+        image: none;
+    }
+
+    QComboBox#settingCombo QAbstractItemView {
+        background-color: #ffffff;
+        border: 1px solid #a8d1f1;
+        color: #333333;
+        selection-background-color: #a8d1f1;
+        selection-color: white;
+        outline: 0;
+    }
+
+QPushButton#installButton {
+    background-color: #a8d1f1;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+    QPushButton#installButton[alternate="true"] {
+        background-color: #8dbad9;
+    }
+
+    QPushButton#installButton:hover {
+        background-color: #6a9cc2;
+        font-size: 24px;
+        margin-left: 0px;
+        margin-right: 0px;
+        border: 2px solid white;
+    }
+
+    QPushButton#installButton[alternate="true"]:hover {
+        background-color: #6a9cc2;
+    }
+
+    QPushButton#installButton:pressed {
+        background-color: #5588af;
+        font-size: 21px;
+        padding-top: 5px;
+    }
+
+QLabel#popup_header_label {
+    font-weight: bold;
+    font-size: 16pt;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    background-color: transparent;
+    padding: 0px;
+}
+
+QLabel#popupMessageLabel {
+    color: #2c3e50;
+    font-size: 14pt;
+    padding: 30px;
+    background-color: transparent;
+    border: none;
+}
+
+QLineEdit#popup_input_field {
+    border: 1px solid #a8d1f1;
+    border-radius: 0px;
+    padding: 5px;
+    background-color: white;
+    font-size: 14px;
+}
+
+    QLineEdit#popup_input_field:focus {
+        border: 2px solid #8dbad9;
+    }
+
+QSpinBox#popup_spinbox {
+    padding: 5px;
+    border: 1px solid #a8d1f1;
+    border-radius: 0px;
+    font-size: 14px;
+    background-color: white;
+}
+
+QFrame#popup_divider_line {
+    color: #a8d1f1;
+}
+
+QWidget#popup_timer_container {
+    background-color: #e8f4fc;
+    border: 1px solid #a8d1f1;
+}
+
+QComboBox#popup_dropdown {
+    border: 1px solid #a8d1f1;
+    border-radius: 0px;
+    padding: 5px;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+    QComboBox#popup_dropdown::drop-down {
+        border: none;
+    }
+
+    QComboBox#popup_dropdown QAbstractItemView {
+        background-color: #ffffff;
+        selection-background-color: #a8d1f1;
+        selection-color: white;
+    }
+
+QPushButton#popup_btn_action,
+QPushButton#popup_btn_destructive,
+QPushButton#popup_btn_confirm,
+QPushButton#popup_btn_cancel {
+    font-weight: bold;
+    border: none;
+    border-radius: 0px;
+    font-size: 14px;
+    min-width: 100px;
+}
+
+QPushButton#popup_btn_action {
+    background-color: #a8d1f1;
+    color: white;
+}
+
+    QPushButton#popup_btn_action:hover {
+        background-color: #8dbad9;
+    }
+
+QPushButton#popup_btn_destructive {
+    background-color: #e74c3c;
+    color: white;
+}
+
+    QPushButton#popup_btn_destructive:hover {
+        background-color: #c0392b;
+    }
+
+QPushButton#popup_btn_confirm {
+    background-color: #27ae60;
+    color: white;
+}
+
+    QPushButton#popup_btn_confirm:hover {
+        background-color: #2ecc71;
+    }
+
+QPushButton#popup_btn_cancel {
+    background-color: #95a5a6;
+    color: white;
+}
+
+    QPushButton#popup_btn_cancel:hover {
+        background-color: #7f8c8d;
+    }

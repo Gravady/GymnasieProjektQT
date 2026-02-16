@@ -1,0 +1,9 @@
+<map id="ContentArea::configureLayout" name="ContentArea::configureLayout">
+<area shape="rect" id="Node000001" title=" " alt="" coords="253,56,447,83"/>
+<area shape="rect" id="Node000002" href="$class_connect.html#af6c9e5b04076b1686442d7d0d8da8eb3" title=" " alt="" coords="12,5,198,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="265,53,173,35,173,30,269,51"/>
+<area shape="rect" id="Node000003" href="$class_installation.html#a7dfafd86db5e2956b30255bcff222d40" title=" " alt="" coords="5,56,205,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="234,70,205,72,205,67,239,69"/>
+<area shape="rect" id="Node000004" href="$class_content_area.html#a80b782cf7c46824f26a084a5da8a394b" title=" " alt="" coords="13,107,197,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="270,86,173,109,172,103,264,87"/>
+</map>

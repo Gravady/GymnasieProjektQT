@@ -1,0 +1,17 @@
+<map id="include/windows/screen.h" name="include/windows/screen.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="316,5,488,32"/>
+<area shape="rect" id="Node000002" href="$frame_8h.html" title=" " alt="" coords="211,80,342,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="365,41,300,82,297,77,370,38"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title=" " alt="" coords="314,245,388,272"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="399,46,356,246,352,244,394,48"/>
+<area shape="rect" id="Node000007" href="$screen_8cpp.html" title=" " alt="" coords="440,80,602,107"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="436,38,502,79,497,79,435,43"/>
+<area shape="rect" id="Node000003" href="$window__elements_8h.html" title=" " alt="" coords="36,155,168,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="233,115,148,156,146,152,238,112"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="301,116,328,153,345,203,352,246,348,243,340,204,324,156,299,121"/>
+<area shape="rect" id="Node000006" href="$frame_8cpp.html" title=" " alt="" coords="192,163,314,189"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="271,120,258,164,254,161,267,123"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="181,200,316,244,311,246,180,205"/>
+<area shape="rect" id="Node000005" href="$window__elements_8cpp.html" title=" " alt="" coords="5,245,199,272"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="104,211,104,246,100,244,100,215"/>
+</map>

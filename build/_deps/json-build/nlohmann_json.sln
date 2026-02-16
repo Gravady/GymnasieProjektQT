@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{C823D472-826C-3B5F-8989-E8861628D92C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{09E368F9-217E-3F61-859E-1A10C8615B0B} = {09E368F9-217E-3F61-859E-1A10C8615B0B}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "..\..\\ZERO_CHECK.vcxproj", "{09E368F9-217E-3F61-859E-1A10C8615B0B}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		MinSizeRel|x64 = MinSizeRel|x64
+		RelWithDebInfo|x64 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C823D472-826C-3B5F-8989-E8861628D92C}.Debug|x64.ActiveCfg = Debug|x64
+		{C823D472-826C-3B5F-8989-E8861628D92C}.Release|x64.ActiveCfg = Release|x64
+		{C823D472-826C-3B5F-8989-E8861628D92C}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{C823D472-826C-3B5F-8989-E8861628D92C}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.Debug|x64.ActiveCfg = Debug|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.Debug|x64.Build.0 = Debug|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.Release|x64.ActiveCfg = Release|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.Release|x64.Build.0 = Release|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{09E368F9-217E-3F61-859E-1A10C8615B0B}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D773DB73-440D-363B-8F1A-3AEC1AF9641E}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

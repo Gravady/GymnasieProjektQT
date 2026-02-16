@@ -1,0 +1,21 @@
+<map id="src/gui/image.cpp" name="src/gui/image.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="346,5,470,32"/>
+<area shape="rect" id="Node000002" href="$image_8h.html" title=" " alt="" coords="163,80,296,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="379,32,276,76,274,71,374,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="321,80,386,107"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="401,31,374,70,370,65,396,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="410,80,516,107"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="419,30,447,68,441,67,417,35"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="540,80,609,107"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="437,30,534,73,529,74,437,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,155,75,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,110,88,151,87,146,195,105"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="98,155,174,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="216,106,165,147,163,143,211,108"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="198,155,260,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="231,105,232,140,227,138,227,109"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="285,155,358,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="246,105,296,145,291,145,244,110"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="382,155,456,181"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="263,105,374,148,369,149,262,110"/>
+</map>

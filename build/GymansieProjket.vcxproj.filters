@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\assets\decode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\assets\sound.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\bytestream\cifile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\bytestream\cijson.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\bytestream\citext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\gui\frame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\gui\image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\gui\popup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\gui\window_elements.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\windows\debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\src\windows\screen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\S5YYZ2ZCNV_Debug\qrc_resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\S5YYZ2ZCNV_Release\qrc_resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\S5YYZ2ZCNV_MinSizeRel\qrc_resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\GymansieProjket_autogen\S5YYZ2ZCNV_RelWithDebInfo\qrc_resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\assets\decode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\assets\sound.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\bytestream\cifile.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\bytestream\cijson.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\bytestream\citext.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\gui\frame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\gui\image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\gui\popup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\gui\window_elements.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\process\startup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\util\citime.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\util\compile.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\windows\debug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\windows\screen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\windows\win.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\include\windows\win_utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\CMakeFiles\f69f17f1af65ac9aed3ef86fa3040bf7\qrc_resources.cpp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\build\_deps\json-src\nlohmann_json.natvis" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\markar6\source\repos\GymnasieProjektQT\GymnasieProjektQT\Resources\resources.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3FCFEA9B-C868-3AB5-98FB-DA602E8CC575}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{7D725C01-CEFA-3D6F-8137-9E19ACC973E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{F5915E29-17C1-389A-9EE9-49DE30DF95BF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

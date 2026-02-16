@@ -1,0 +1,38 @@
+var class_menu_stack =
+[
+    [ "PageIndex", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722d", [
+      [ "Menu", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722dab61541208db7fa7dba42c85224405911", null ],
+      [ "Tracking", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722da2205dc082ba550b67ad71e3e2241d9a6", null ],
+      [ "Connect", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722da49ab28040dfa07f53544970c6d147e1e", null ],
+      [ "Goals", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722dad93302eabf22ebf309dffabfe626a2d5", null ],
+      [ "Settings", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722daf4f70727dc34561dfde1a3c529b6205c", null ],
+      [ "Installation", "class_menu_stack.html#a82c177fbf7073d2ef71148999672722da7cd8fb6e31cc946c078d2740c76a9899", null ]
+    ] ],
+    [ "MenuStack", "class_menu_stack.html#ac307a5b6aed3dec67148de0a9ffb2929", null ],
+    [ "MenuStack", "class_menu_stack.html#a37025601c1ea7ce46b70fc83349441db", null ],
+    [ "addSideMenuWidgetItem", "class_menu_stack.html#a7b42625bc5c64d32416ed69b45330ea3", null ],
+    [ "addToCurrentEvent", "class_menu_stack.html#a397ec617a49e596f79df5888eed98d80", null ],
+    [ "getCurrentPageIndex", "class_menu_stack.html#a46037768f7b16d31b09502a64354f791", null ],
+    [ "getCurrentWindow", "class_menu_stack.html#af46f1685e56537af8f6a158875efc469", null ],
+    [ "getDisplayWidget", "class_menu_stack.html#ac58c6f969e6f085440efbc708d3bf885", null ],
+    [ "getGlobalInstance", "class_menu_stack.html#a53df6b7464775e18208485b65a5fdceb", null ],
+    [ "getStackWidget", "class_menu_stack.html#a79b36c4112feaa6862d72162180628a9", null ],
+    [ "getWindowFromIndex", "class_menu_stack.html#a9d2ace1f3de71d3d089453434555dcf8", null ],
+    [ "operator=", "class_menu_stack.html#a016b4f48d6faf12b747dbba22516dc4e", null ],
+    [ "registerPageToIndex", "class_menu_stack.html#a3192f2b30a3c763a3cdfb0bd307b84ac", null ],
+    [ "switchToWindow", "class_menu_stack.html#a841313c1088f431fafb01f3e77289980", null ],
+    [ "swtichToMenu", "class_menu_stack.html#afbf8cb4cfcf0a90d4a3d589831998169", null ],
+    [ "currentBoxLayout", "class_menu_stack.html#ad4ca33c97920ac42bc5bb9a2d46faa1e", null ],
+    [ "currentWidgetEvent", "class_menu_stack.html#aeed071b2294814120f31922373bf8532", null ],
+    [ "currentWindow", "class_menu_stack.html#a2e00056de022e9c68f1cd6c92bd2db6c", null ],
+    [ "globalInstance", "class_menu_stack.html#a5c905674af84e36f7927c23c22042641", null ],
+    [ "has_registered_pages", "class_menu_stack.html#a59f3bd4bec957a03fabb618361739563", null ],
+    [ "mainWindow", "class_menu_stack.html#a317bc914ce05fcb1321f40bd224b0fc5", null ],
+    [ "menuPageIndex", "class_menu_stack.html#a92d030e3b50a4960f19e1b9881ce64e8", null ],
+    [ "pageIndexing", "class_menu_stack.html#a796a593c7d395dfa388c7b977b671c0b", null ],
+    [ "pWidgetItemMemoryV", "class_menu_stack.html#a5276a714e111198877a53a9e69b378d5", null ],
+    [ "registered_page_count", "class_menu_stack.html#af31c7d5b5fdf5ca94592aa12a646bb78", null ],
+    [ "sideMenuStack", "class_menu_stack.html#a14b6e18be141706e58dd812c46778e07", null ],
+    [ "widgetParent", "class_menu_stack.html#abc63aaf9fde51b5ee5f282ec34bbba76", null ],
+    [ "windowWidgets", "class_menu_stack.html#a6319efdf412a6d3a5bd4a4474d219659", null ]
+];

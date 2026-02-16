@@ -1,0 +1,20 @@
+<map id="Installation" name="Installation">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,1828,144,1919"/>
+<area shape="rect" id="Node000002" href="$class_content_area.html" title=" " alt="" coords="5,1560,144,1693"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,1706,77,1828,72,1828,73,1709"/>
+<area shape="rect" id="Node000003" href="$class_i_menu_stack.html" title=" " alt="" coords="49,1077,188,1403"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="95,1415,96,1427,83,1561,78,1560,91,1426,94,1420"/>
+<area shape="rect" id="Node000005" href="$class_widget_item_memory.html" title=" " alt="" coords="168,1475,344,1779"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="98,1400,107,1427,117,1449,124,1457,132,1462,157,1475,153,1477,130,1466,120,1461,113,1452,102,1428,98,1405"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="37,776,99,845"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="74,858,102,1077,97,1078,74,863"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="239,1475,226,1428,197,1360,197,1355,231,1426,244,1475"/>
+<area shape="rect" id="Node000006" href="$class_main_window.html" title=" " alt="" coords="122,616,336,1005"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="179,1007,168,1061,162,1060,180,1002"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="52,240,148,309"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="110,321,163,543,181,616,175,616,158,545,110,327"/>
+<area shape="rect" id="Node000008" href="$class_window_work_flow.html" title=" " alt="" coords="172,240,287,309"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="230,306,232,599,227,599,229,312"/>
+<area shape="rect" id="Node000009" href="$class_s_c_r_e_e_n.html" title=" " alt="" coords="311,5,460,544"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="316,546,305,593,303,601,298,599,300,591,318,541"/>
+</map>

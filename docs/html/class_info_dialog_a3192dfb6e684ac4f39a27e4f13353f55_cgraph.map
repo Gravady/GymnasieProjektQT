@@ -1,0 +1,25 @@
+<map id="InfoDialog::InfoDialog" name="InfoDialog::InfoDialog">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,69,153,96"/>
+<area shape="rect" id="Node000002" href="$class_i_popup.html#a9504235342c18e4681cebe6f06083466" title=" " alt="" coords="204,44,315,71"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,70,190,66,186,69,154,75"/>
+<area shape="rect" id="Node000003" href="$popup_8cpp.html#ab0fde003476411238c9bf38ffb2daf58" title=" " alt="" coords="201,95,318,121"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,90,188,97,183,99,154,96"/>
+<area shape="rect" id="Node000004" href="$class_x_audio_handler.html#a37a4961e5af686867f3a1d226f428764" title=" " alt="" coords="366,44,550,71"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="314,91,391,74,386,76,316,97"/>
+<area shape="rect" id="Node000007" href="$class_x_audio_handler.html#aba0aa8583b1118df38270eb9d3a3dcff" title=" " alt="" coords="370,120,547,147"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="318,113,357,120,351,120,319,118"/>
+<area shape="rect" id="Node000005" href="$class_x_audio_handler.html#a4a1aba0a3dc44cf08df39fca60d27e96" title=" " alt="" coords="606,17,810,44"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="550,45,593,43,588,44,551,50"/>
+<area shape="rect" id="Node000006" href="$class_x_audio_handler.html#ac826672b15267037e3b2b0820d97c182" title=" " alt="" coords="884,5,1058,48"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="810,26,871,28,866,29,810,32"/>
+<area shape="rect" id="Node000008" href="$class_audio_decode.html#abf98e17dff468a61810908e4bc90fcb0" title=" " alt="" coords="606,69,810,96"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="527,117,626,99,621,100,528,122"/>
+<area shape="rect" id="Node000010" href="$class_audio_decode.html#a541ca35c13c5a12478573f585957ae82" title=" " alt="" coords="600,120,816,147"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="547,131,587,133,581,134,548,136"/>
+<area shape="rect" id="Node000011" href="$class_x_audio_handler.html#a45996f7571e473a1e7b8c3958587dc5a" title=" " alt="" coords="598,171,818,197"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="528,145,626,167,621,167,528,150"/>
+<area shape="rect" id="Node000012" href="$class_x_audio_handler.html#ae331fc328f450b5ddb3bf29880beaa56" title=" " alt="" coords="625,221,791,248"/>
+<area shape="poly" id="edge11_Node000007_Node000012" title=" " alt="" coords="481,144,534,176,599,207,623,217,618,216,597,212,531,181,480,150"/>
+<area shape="rect" id="Node000009" href="$namespace_w_i_n_u_t_i_l_s.html#a056b5363516c964e5851858b7ce424eb" title=" " alt="" coords="866,72,1077,99"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="810,81,853,84,848,84,810,86"/>
+</map>

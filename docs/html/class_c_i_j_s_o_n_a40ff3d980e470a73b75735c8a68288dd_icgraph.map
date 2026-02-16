@@ -1,0 +1,9 @@
+<map id="CIJSON::setValueNoSave" name="CIJSON::setValueNoSave">
+<area shape="rect" id="Node000001" title=" " alt="" coords="435,43,611,69"/>
+<area shape="rect" id="Node000002" href="$class_calendar_entry_popup.html#aea7bdd106696062193b95be7164cff86" title=" " alt="" coords="224,5,366,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="417,43,366,38,366,33,422,43"/>
+<area shape="rect" id="Node000004" href="$class_settings.html#a51fb628997fed0135f03ad2f4019a036" title=" " alt="" coords="203,72,387,99"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="422,69,388,76,387,71,417,70"/>
+<area shape="rect" id="Node000003" href="$class_calendar_entry_popup.html#aa8e1fe0aab283bb9ecf1490c6fa6cbe5" title=" " alt="" coords="5,5,155,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="207,28,155,29,155,24,212,26"/>
+</map>

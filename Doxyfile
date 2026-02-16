@@ -1,0 +1,42 @@
+#doxygen DoxyFile
+# start docs/html/index.html
+
+PROJECT_NAME           = "GymnasieProjekt"
+OUTPUT_DIRECTORY       = docs
+CREATE_SUBDIRECTORIES  = NO
+ALLOW_UNICODE_NAMES    = YES
+
+INPUT                  = . src include
+FILE_PATTERNS          = *.cpp *.h *.hpp
+RECURSIVE              = YES
+
+EXCLUDE                = bin build out audio Resources .vs
+EXCLUDE_PATTERNS       = */bin/* */build/* */out/* */.vs/*
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+
+HAVE_DOT               = YES
+DOT_PATH               = "C:\Program Files (x86)\Graphviz\bin"
+DOT_NUM_THREADS        = 0
+UML_LOOK               = YES
+TEMPLATE_RELATIONS     = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GRAPHICAL_HIERARCHY    = YES
+DIRECTORY_GRAPH        = YES
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+GROUP_GRAPHS           = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+DOT_GRAPH_MAX_NODES    = 100
+MAX_DOT_GRAPH_DEPTH    = 0
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = html

@@ -1,0 +1,13 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,107,74,133"/>
+<area shape="rect" id="Node000001" href="$class_calendar.html" title=" " alt="" coords="159,5,232,32"/>
+<area shape="poly" id="edge9_Node000000_Node000001" title=" " alt="" coords="60,94,87,67,120,42,161,26,157,30,123,46,91,71,64,97"/>
+<area shape="rect" id="Node000002" href="$class_loading_bar.html" title=" " alt="" coords="153,56,239,83"/>
+<area shape="poly" id="edge10_Node000000_Node000002" title=" " alt="" coords="87,102,154,81,151,85,90,107"/>
+<area shape="rect" id="Node000003" href="$class_menu_todays_goals.html" title=" " alt="" coords="131,107,260,133"/>
+<area shape="poly" id="edge11_Node000000_Node000003" title=" " alt="" coords="89,117,133,118,129,122,90,123"/>
+<area shape="rect" id="Node000004" href="$class_menu_weekly_progress.html" title=" " alt="" coords="122,157,270,184"/>
+<area shape="poly" id="edge12_Node000000_Node000004" title=" " alt="" coords="88,133,155,155,150,158,88,138"/>
+<area shape="rect" id="Node000005" href="$class_pie_chart.html" title=" " alt="" coords="160,208,232,235"/>
+<area shape="poly" id="edge13_Node000000_Node000005" title=" " alt="" coords="63,142,91,169,123,194,162,212,156,213,120,198,87,173,61,147"/>
+</map>

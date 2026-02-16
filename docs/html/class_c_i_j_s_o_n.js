@@ -1,0 +1,28 @@
+var class_c_i_j_s_o_n =
+[
+    [ "CalendarEntry", "struct_c_i_j_s_o_n_1_1_calendar_entry.html", "struct_c_i_j_s_o_n_1_1_calendar_entry" ],
+    [ "CIJSON", "class_c_i_j_s_o_n.html#a57945d141c0d3df8e2fab8a00348a558", null ],
+    [ "flushBiWeeklyData", "class_c_i_j_s_o_n.html#a05dc29df0964e9297aaab1ff16c58a51", null ],
+    [ "getAppNameAndTime", "class_c_i_j_s_o_n.html#a704fc7f8176a99ae664e4773ddd9a6b4", null ],
+    [ "getDefaultConfigPath", "class_c_i_j_s_o_n.html#aadffcee3f08d1ed7667227508e7f72c6", null ],
+    [ "getDefaultDirPath", "class_c_i_j_s_o_n.html#acf56c56157ec687d7fd104167914b490", null ],
+    [ "getDefaultValuePath", "class_c_i_j_s_o_n.html#a5789b8db4dd6a2b7e1362d341a6d6526", null ],
+    [ "getEntriesForDate", "class_c_i_j_s_o_n.html#acfea43b4a584efb6129ff94c49224e8d", null ],
+    [ "getIndent", "class_c_i_j_s_o_n.html#a5a3c12080cfaafcdf0e3896e4fe6e5c8", null ],
+    [ "getLastSevenDays", "class_c_i_j_s_o_n.html#a21277fd77d5e39c3499c0641c75d05cc", null ],
+    [ "getNumberOfAppsForDay", "class_c_i_j_s_o_n.html#af8b8f7f34366b2fcbc5e86e3bfe6c815", null ],
+    [ "getProcentageCompleteForDay", "class_c_i_j_s_o_n.html#a1bc3a0edd550ee91b8eca3bf9f533655", null ],
+    [ "getProcentageCompleteForEntry", "class_c_i_j_s_o_n.html#a524d5df7ec2c1c1ab7f7a4fba44e2e95", null ],
+    [ "getValue", "class_c_i_j_s_o_n.html#a35ce95dad0f5490b2e6d481e8cb0cfe5", null ],
+    [ "getWeekDates", "class_c_i_j_s_o_n.html#a4442bf9413aad3a945b0dbcb545eeff9", null ],
+    [ "getWeeklyProgress", "class_c_i_j_s_o_n.html#acb16174dc7210e3534657412270d68e2", null ],
+    [ "openFile", "class_c_i_j_s_o_n.html#a70b75ed3b756b4c5f345adef0cf2361a", null ],
+    [ "removeValue", "class_c_i_j_s_o_n.html#a593c07d404d3ddb4f91b79e505752c59", null ],
+    [ "saveFile", "class_c_i_j_s_o_n.html#a1c0bcf6365cd6cb5dff34ea10ab87703", null ],
+    [ "setValue", "class_c_i_j_s_o_n.html#ab974209a241d03e103b340a950d04358", null ],
+    [ "setValue", "class_c_i_j_s_o_n.html#a233de1fd443a71757dba681eaa86e5ef", null ],
+    [ "setValueNoSave", "class_c_i_j_s_o_n.html#a40ff3d980e470a73b75735c8a68288dd", null ],
+    [ "Data", "class_c_i_j_s_o_n.html#ae5a8f2689e146d88186ef3694893427a", null ],
+    [ "fileName", "class_c_i_j_s_o_n.html#a39be5abb5aee591f29d43c2fdd01527c", null ],
+    [ "fileType", "class_c_i_j_s_o_n.html#a41f62031a6c7cc78a21862b5c15b4d0a", null ]
+];

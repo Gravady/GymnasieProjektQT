@@ -1,0 +1,9 @@
+<map id="MainWindow" name="MainWindow">
+<area shape="rect" id="Node000001" title=" " alt="" coords="76,616,290,1005"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,240,101,309"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,321,116,543,134,616,128,616,111,545,63,327"/>
+<area shape="rect" id="Node000003" href="$class_window_work_flow.html" title=" " alt="" coords="125,240,240,309"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,307,185,599,180,599,181,311"/>
+<area shape="rect" id="Node000004" href="$class_s_c_r_e_e_n.html" title=" " alt="" coords="264,5,413,544"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="271,541,258,593,256,601,251,599,253,591,269,546"/>
+</map>

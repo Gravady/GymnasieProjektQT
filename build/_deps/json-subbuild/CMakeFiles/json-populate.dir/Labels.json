@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/json-populate"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/4c4d5f502082f28a3f8a13affe035cd4/json-populate.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/ff04b95ac25bc7d4a1fea9bddb21cf89/json-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/markar6/source/repos/GymnasieProjektQT/GymnasieProjektQT/build/_deps/json-subbuild/CMakeFiles/c0cd417dd88c95ee62efbbdc5baf6bd3/json-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"json-populate"
+		],
+		"name" : "json-populate"
+	}
+}

@@ -1,0 +1,31 @@
+<map id="CIJSON::getDefaultValuePath" name="CIJSON::getDefaultValuePath">
+<area shape="rect" id="Node000001" title=" " alt="" coords="651,232,850,259"/>
+<area shape="rect" id="Node000002" href="$namespace_s_t_a_r_t_u_p.html#ae295e7eae5e651e5977f4ec24ccb3ea1" title=" " alt="" coords="424,5,571,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="735,217,714,180,685,133,647,86,602,46,572,32,571,27,605,42,651,82,689,130,719,177,740,219"/>
+<area shape="rect" id="Node000005" href="$class_c_i_j_s_o_n.html#a57945d141c0d3df8e2fab8a00348a558" title=" " alt="" coords="433,56,562,83"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="729,219,677,158,642,125,602,97,563,82,563,76,605,92,645,121,681,154,734,220"/>
+<area shape="rect" id="Node000006" href="$class_loading_bar.html#a3861f8bf8e3b4254ec7e34a5a215f920" title=" " alt="" coords="418,107,577,133"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="719,222,667,185,602,148,572,137,571,131,604,143,670,180,724,222"/>
+<area shape="rect" id="Node000007" href="$class_menu_todays_goals.html#ad69b81af61d3fb6f9b7c192f9a30e44e" title=" " alt="" coords="392,157,603,200"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="679,228,581,203,581,198,685,227"/>
+<area shape="rect" id="Node000008" href="$class_menu_weekly_progress.html#afaa04a3c8cb4a84386d4f0adc2a17ea1" title=" " alt="" coords="420,224,576,267"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="633,246,577,248,576,243,638,245"/>
+<area shape="rect" id="Node000009" href="$class_calendar_entry_popup.html#aea7bdd106696062193b95be7164cff86" title=" " alt="" coords="203,283,344,325"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="679,264,604,281,466,297,345,304,344,299,465,291,603,276,685,262"/>
+<area shape="rect" id="Node000011" href="$class_calendar_entry_popup.html#a854f847d41daaaa9786845615b7f3f06" title=" " alt="" coords="203,400,344,443"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="741,271,722,315,693,365,654,412,631,433,605,449,570,463,535,470,498,473,461,472,391,462,332,446,333,441,392,457,461,467,498,468,534,465,569,458,602,444,628,428,650,409,689,362,718,313,737,274"/>
+<area shape="rect" id="Node000012" href="$class_pie_chart.html#afeeebeadcd5ec20fbf6702c4d60ec93f" title=" " alt="" coords="432,408,563,435"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="734,270,681,336,645,370,605,398,564,414,563,409,602,394,642,366,677,333,729,272"/>
+<area shape="rect" id="Node000013" href="$class_calendar_entry_popup.html#ad89f768e6d749fc53f0d1e18a8eaa651" title=" " alt="" coords="427,341,568,384"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="715,266,604,325,561,343,559,338,602,320,710,267"/>
+<area shape="rect" id="Node000003" href="$namespace_s_t_a_r_t_u_p.html#a7fbd2ee2b9a8f26109c21aacbf062ec7" title=" " alt="" coords="220,5,327,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="407,20,328,21,326,16,412,17"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="55,5,105,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="203,21,106,21,104,16,206,17"/>
+<area shape="rect" id="Node000010" href="$class_calendar_entry_popup.html#aa8e1fe0aab283bb9ecf1490c6fa6cbe5" title=" " alt="" coords="5,341,155,384"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="185,331,154,343,151,338,190,329"/>
+<area shape="poly" id="edge11_Node000011_Node000010" title=" " alt="" coords="185,396,153,387,153,382,190,395"/>
+<area shape="poly" id="edge15_Node000013_Node000009" title=" " alt="" coords="410,341,344,325,344,320,415,340"/>
+<area shape="poly" id="edge14_Node000013_Node000010" title=" " alt="" coords="410,365,155,365,155,360,412,360"/>
+<area shape="poly" id="edge16_Node000013_Node000011" title=" " alt="" coords="415,384,345,405,344,400,410,385"/>
+</map>

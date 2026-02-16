@@ -1,0 +1,8 @@
+<map id="SideMenu::spawnUIElements" name="SideMenu::spawnUIElements">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,200,56"/>
+<area shape="rect" id="Node000002" href="$class_menu_stack.html#a53df6b7464775e18208485b65a5fdceb" title=" " alt="" coords="248,29,448,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,40,235,43,229,43,200,45"/>
+<area shape="rect" id="Node000003" href="$class_menu_stack.html#ac307a5b6aed3dec67148de0a9ffb2929" title=" " alt="" coords="496,29,657,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="448,40,483,43,478,43,448,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="538,28,531,21,536,11,551,5,577,3,604,5,620,15,615,14,603,10,577,8,553,10,540,15,536,20,543,30"/>
+</map>

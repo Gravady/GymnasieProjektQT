@@ -1,0 +1,26 @@
+<map id="CIJSON::saveFile" name="CIJSON::saveFile">
+<area shape="rect" id="Node000001" title=" " alt="" coords="926,131,1054,157"/>
+<area shape="rect" id="Node000002" href="$class_calendar_entry_popup.html#aea7bdd106696062193b95be7164cff86" title=" " alt="" coords="480,5,621,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="960,120,923,94,877,70,811,51,743,38,678,31,622,29,621,23,679,26,744,33,813,46,879,66,926,90,965,121"/>
+<area shape="rect" id="Node000004" href="$class_c_i_j_s_o_n.html#a593c07d404d3ddb4f91b79e505752c59" title=" " alt="" coords="709,80,863,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="916,126,842,110,843,105,921,126"/>
+<area shape="rect" id="Node000010" href="$class_c_i_j_s_o_n.html#ab974209a241d03e103b340a950d04358" title=" " alt="" coords="721,131,850,157"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="908,144,851,147,851,141,913,144"/>
+<area shape="rect" id="Node000011" href="$class_c_i_j_s_o_n.html#a233de1fd443a71757dba681eaa86e5ef" title=" " alt="" coords="721,181,850,208"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="921,161,843,183,842,178,916,162"/>
+<area shape="rect" id="Node000012" href="$class_settings.html#a51fb628997fed0135f03ad2f4019a036" title=" " alt="" coords="694,232,878,259"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="963,166,924,197,879,222,848,234,847,229,877,218,921,192,958,168"/>
+<area shape="rect" id="Node000003" href="$class_calendar_entry_popup.html#aa8e1fe0aab283bb9ecf1490c6fa6cbe5" title=" " alt="" coords="258,39,407,81"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="462,41,409,51,407,46,467,39"/>
+<area shape="rect" id="Node000005" href="$class_c_i_j_s_o_n.html#a05dc29df0964e9297aaab1ff16c58a51" title=" " alt="" coords="455,139,646,165"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="717,110,608,141,606,135,712,112"/>
+<area shape="rect" id="Node000009" href="$class_calendar_entry_popup.html#a854f847d41daaaa9786845615b7f3f06" title=" " alt="" coords="480,72,621,115"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="691,94,622,96,621,91,696,93"/>
+<area shape="rect" id="Node000006" href="$namespace_s_t_a_r_t_u_p.html#ae295e7eae5e651e5977f4ec24ccb3ea1" title=" " alt="" coords="260,139,406,165"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="437,152,407,155,406,149,442,152"/>
+<area shape="rect" id="Node000007" href="$namespace_s_t_a_r_t_u_p.html#a7fbd2ee2b9a8f26109c21aacbf062ec7" title=" " alt="" coords="103,139,210,165"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="242,153,211,155,210,149,247,151"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,139,55,165"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="85,154,56,154,54,150,89,150"/>
+<area shape="poly" id="edge9_Node000009_Node000003" title=" " alt="" coords="462,81,408,74,408,69,467,80"/>
+</map>

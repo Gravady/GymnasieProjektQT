@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['savefile_0',['saveFile',['../class_c_i_f_i_l_e.html#a775d96be01114e954f33453389d497b3',1,'CIFILE::saveFile()'],['../class_c_i_j_s_o_n.html#a1c0bcf6365cd6cb5dff34ea10ab87703',1,'CIJSON::saveFile()'],['../class_c_i_t_e_x_t.html#a6471d6ba71f2006957b69186efdd5cd2',1,'CITEXT::saveFile()']]],
+  ['screen_1',['SCREEN',['../class_s_c_r_e_e_n.html#ae686bdf6e3441e965e691ab39448bf68',1,'SCREEN::SCREEN()=default'],['../class_s_c_r_e_e_n.html#a87e4dd156274e09881c9693167fe857a',1,'SCREEN::SCREEN(const SCREEN &amp;screen)=delete'],['../class_s_c_r_e_e_n.html#adfca328aff4dc16c39b521d9b2954f57',1,'SCREEN::SCREEN(SCREEN &amp;&amp;screen)=default'],['../class_s_c_r_e_e_n.html#a88b6b08f4b1cb965d740e77fc8705c02',1,'SCREEN::SCREEN(HMONITOR monitor)']]],
+  ['screen_5fhandler_2',['SCREEN_HANDLER',['../class_s_c_r_e_e_n___h_a_n_d_l_e_r.html#abe4c3198fc930f84dfe80f6230bf5368',1,'SCREEN_HANDLER::SCREEN_HANDLER()=default'],['../class_s_c_r_e_e_n___h_a_n_d_l_e_r.html#a2c1b6bc0d0d3cc22fbaf2f7329db0af2',1,'SCREEN_HANDLER::SCREEN_HANDLER(const SCREEN_HANDLER &amp;handler)=delete'],['../class_s_c_r_e_e_n___h_a_n_d_l_e_r.html#a4d7eef7b9a55655b6feb1ea583195195',1,'SCREEN_HANDLER::SCREEN_HANDLER(SCREEN_HANDLER &amp;&amp;handler)=default']]],
+  ['setautomaticresize_3',['setAutomaticResize',['../class_g_u_i_i_m_a_g_e.html#ac8f55eb3a919b749c8bcfbf1a0cff4e3',1,'GUIIMAGE']]],
+  ['setconfigperms_4',['setConfigPerms',['../class_c_i_f_i_l_e.html#accd861a4a80ec7a0d76a01901e83c725',1,'CIFILE']]],
+  ['setmainwindow_5',['setMainWindow',['../class_i_menu_stack.html#aadb6a685c5701baa4e8f86258c5cb699',1,'IMenuStack']]],
+  ['setmastersounddir_6',['setMasterSoundDir',['../class_x_audio_handler.html#ac826672b15267037e3b2b0820d97c182',1,'XAudioHandler']]],
+  ['settimer_7',['setTimer',['../class_c_i_t_i_m_e.html#af4f4a673a22d895bd7e9da304d08f5f7',1,'CITIME']]],
+  ['settings_8',['Settings',['../class_settings.html#a2bd0d0e3e33db6d16425288185bd0f47',1,'Settings']]],
+  ['setupuiframe_9',['setupUIFrame',['../class_main_window.html#aeff706e38bdae224dd14bb15c9ee7d7f',1,'MainWindow']]],
+  ['setupwindow_10',['setupWindow',['../class_i_menu_stack.html#a66a1d3820486da41c3a1c8bb2c926840',1,'IMenuStack']]],
+  ['setvalue_11',['setValue',['../class_c_i_j_s_o_n.html#a233de1fd443a71757dba681eaa86e5ef',1,'CIJSON::setValue(const T &amp;value, Args &amp;&amp;... nestedKeys) noexcept'],['../class_c_i_j_s_o_n.html#ab974209a241d03e103b340a950d04358',1,'CIJSON::setValue(const std::string &amp;jsonPtr, const T &amp;value) noexcept']]],
+  ['setvaluenosave_12',['setValueNoSave',['../class_c_i_j_s_o_n.html#a40ff3d980e470a73b75735c8a68288dd',1,'CIJSON']]],
+  ['shutdown_13',['shutdown',['../class_c_i_t_i_m_e.html#a34d15ebcfcd6c61b193d24e3d4c39f2c',1,'CITIME::shutdown()'],['../class_d_e_b_u_g___i_n_f_o.html#ae9814c576bd7d5242bf66c2f67ccbb00',1,'DEBUG_INFO::shutdown()']]],
+  ['shutdownui_14',['shutDownUI',['../class_main_window.html#a8026ceecd4763f22af9eb456631ef1a9',1,'MainWindow']]],
+  ['sidemenu_15',['SideMenu',['../class_side_menu.html#a6e3815bbfde8cda1f56da4b84a3b7639',1,'SideMenu']]],
+  ['spawnuielements_16',['spawnUIElements',['../class_i_menu_stack.html#aecf09e9559fc424244e1ca9cf93f590f',1,'IMenuStack::spawnUIElements()'],['../class_side_menu.html#a12006dec0b75c04abd0e27f756e58c1d',1,'SideMenu::spawnUIElements()'],['../class_content_area.html#ac0fc9c54eea9f9de7fef40f0b4e5663b',1,'ContentArea::spawnUIElements()'],['../class_menu.html#ac84a288ddc47f8919584d6ec9461dc16',1,'Menu::spawnUIElements()'],['../class_tracking.html#a30c15d301e60396cd853c4337041bc70',1,'Tracking::spawnUIElements()'],['../class_connect.html#af6c9e5b04076b1686442d7d0d8da8eb3',1,'Connect::spawnUIElements()'],['../class_goals.html#a29a7902f04edc50ca79b5a9f9ecda591',1,'Goals::spawnUIElements()'],['../class_settings.html#a51fb628997fed0135f03ad2f4019a036',1,'Settings::spawnUIElements()'],['../class_installation.html#a7dfafd86db5e2956b30255bcff222d40',1,'Installation::spawnUIElements()']]],
+  ['startupandexitentry_17',['startupAndExitEntry',['../class_c_i_t_e_x_t.html#aea85c2ded2f353eab7184a5bd18d702b',1,'CITEXT']]],
+  ['stopsound_18',['stopSound',['../class_x_audio_handler.html#a12760c6f70d0e5a8c7481ad37b4c57ac',1,'XAudioHandler']]],
+  ['storestackcalls_19',['storeStackCalls',['../class_d_e_b_u_g___i_n_f_o.html#adbd8814be7dccd9d8209371af37529bf',1,'DEBUG_INFO']]],
+  ['switchtowindow_20',['switchToWindow',['../class_menu_stack.html#a841313c1088f431fafb01f3e77289980',1,'MenuStack']]],
+  ['swtichtomenu_21',['swtichToMenu',['../class_menu_stack.html#afbf8cb4cfcf0a90d4a3d589831998169',1,'MenuStack']]]
+];
