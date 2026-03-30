@@ -2,9 +2,10 @@
 #include <include/windows/win_utils.h>
 #include <include/assets/decode.h>
 #include <include/bytestream/cijson.h>
+#include <algorithm>
 
 BOOL XAudioHandler::init() {
-    HRESULT hr = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
+    HRESULT hr = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
     if (FAILED(hr) && hr != RPC_E_CHANGED_MODE) return FALSE;
 
     if (FAILED(hr = XAudio2Create(&pXAudio2, 0, XAUDIO2_DEFAULT_PROCESSOR))) return FALSE;
@@ -59,8 +60,7 @@ VOID XAudioHandler::playSound(const std::string& filePath, float volume) {
     if (!loadSuccess || nextSoundData->audioBuffer.empty()) return;
 
     WAVEFORMATEX* pFormat = (WAVEFORMATEX*)&nextSoundData->wfx;
-    if (pFormat->wFormatTag == WAVE_FORMAT_PCM) {
-        pFormat->cbSize = 0;
+    if (pFormat->wFormatTag == WAVE_FORMAT_PCM || pFormat->wFormatTag == WAVE_FORMAT_EXTENSIBLE) {
         pFormat->nBlockAlign = (pFormat->nChannels * pFormat->wBitsPerSample) / 8;
         pFormat->nAvgBytesPerSec = pFormat->nSamplesPerSec * pFormat->nBlockAlign;
     }
@@ -158,7 +158,8 @@ std::unique_ptr<SoundData> XAudioHandler::loadWav(const std::string& path) {
         return nullptr;
     }
 
-    mmioRead(hFile, (HPSTR)&sd->wfx, sizeof(WAVEFORMATEX));
+DWORD fmtSize = static_cast<DWORD>(std::min((DWORD)child.cksize, (DWORD)sizeof(WAVEFORMATEXTENSIBLE)));
+    mmioRead(hFile, (HPSTR)&sd->wfx, fmtSize);
     mmioAscend(hFile, &child, 0);
 
     child.ckid = mmioFOURCC('d', 'a', 't', 'a');

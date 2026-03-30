@@ -222,6 +222,7 @@ ContentArea::ContentArea(QWidget* parent) : IMenuStack(parent) {
 	this->setObjectName("content_area_base");
 }
 
+
 void ContentArea::spawnUIElements() {}
 
 void ContentArea::configureLayout() {

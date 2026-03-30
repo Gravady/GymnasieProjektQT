@@ -8,6 +8,7 @@
 #include <QFileDialog>
 #include <QToolButton>
 #include <QHBoxLayout>
+#include <QStandardPaths>
 
 static void playNotifySound() {
 	XAudioHandler& audioHandler = XAudioHandler::getInstance();
@@ -15,7 +16,7 @@ static void playNotifySound() {
 }
 
 IPopup::IPopup(QWidget* parent) : QDialog(parent) {
-	setModal(true);
+	setWindowModality(Qt::WindowModal);
 }
 
 CalendarEntryPopup::CalendarEntryPopup(const QDate& date, QWidget* parent)
@@ -56,10 +57,10 @@ CalendarEntryPopup::CalendarEntryPopup(const QDate& date, QWidget* parent)
 	appLayout->addWidget(browseBtn);
 
 	mainLayout->addLayout(appLayout);
-
 	connect(browseBtn, &QToolButton::clicked, this, [this]() {
-		QString initialPath = "C:/Desktop";
-		if (!QDir(initialPath).exists()) {
+		std::cout << "Pressing button";
+		QString initialPath = QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);
+		if (initialPath.isEmpty()) {
 			initialPath = QDir::homePath();
 		}
 
@@ -67,6 +68,7 @@ CalendarEntryPopup::CalendarEntryPopup(const QDate& date, QWidget* parent)
 			"Select Application",
 			initialPath,
 			"Executables (*.exe);;All Files (*.*)");
+		
 
 		if (!fileName.isEmpty()) {
 			appInput->setText(QDir::toNativeSeparators(fileName));
